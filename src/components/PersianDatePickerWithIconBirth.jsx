@@ -6,7 +6,7 @@ import persian_fa from "react-date-object/locales/persian_fa";
 import { CalendarDays } from 'lucide-react';
 
 const PersianDatePickerWithIconBirth = ({
-    placeholder = " تاریخ  تولد *",
+    placeholder = "تاریخ تولد*",
     value,
     onChange,
 }) => {

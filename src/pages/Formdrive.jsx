@@ -52,9 +52,9 @@ function Formdrive() {
 
 
     return (
-        <div className="bg-gray-200 p-6">
+        <div className="bg-gray-200  w-[390px] h-[844px mx-auto border border-gray-300 shadow-lg">
             <div className="flex justify-end cursor-pointer"> <ChevronLeft /></div>
-            <div className="p-5  space-y-6">
+            <div className="  space-y-6">
 
                 <div className="flex justify-center font-semibold text-2xl mb-10">اطلاعات کاربردی </div>
                 <div>
