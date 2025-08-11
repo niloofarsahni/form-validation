@@ -32,10 +32,5 @@ Try it out yourself here:
 | shadcn/ui    | UI components & accessibility |
 | Vercel       | Hosting & deployment          |
 
----
 
-## 📦 Installation & Setup
 
-1. **Clone the repo:**  
-   ```bash
-   git clone <your-repo-url>
